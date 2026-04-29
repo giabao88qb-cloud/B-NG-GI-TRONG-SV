@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng Giá Vật Phẩm + Thú</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 900px;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 8px 12px;
+            text-align: left;
+            font-size: 14px;
+        }
+        .header-main {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            border: none;
+            padding: 15px;
+        }
+        .category-header {
+            background-color: #f8cbad; /* Màu hồng nhạt */
+            color: #c00000; /* Chữ đỏ đậm */
+            font-weight: bold;
+        }
+        .item-name {
+            font-weight: bold;
+        }
+        .price-col {
+            text-align: right;
+            font-weight: bold;
+        }
+        .qty-col {
+            text-align: center;
+        }
+        tr:nth-child(even) {
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="6" class="header-main">BẢNG GIÁ VẬT PHẨM + THÚ</th>
+        </tr>
+        <tr class="category-header">
+            <th style="width: 25%;">Vật phẩm</th>
+            <th style="width: 10%;">Số lượng</th>
+            <th style="width: 15%;">Giá</th>
+            <th style="width: 25%;">Thú</th>
+            <th style="width: 12%;">Giá lẻ</th>
+            <th style="width: 13%;">Giá Cặp</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="item-name">Amber</td>
+            <td class="qty-col">10,000</td>
+            <td class="price-col">50,000</td>
+            <td class="item-name">Griffin dame + HP</td>
+            <td class="price-col">100,000</td>
+            <td class="price-col">150,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Vòng Vàng</td>
+            <td class="qty-col">25</td>
+            <td class="price-col">20,000</td>
+            <td class="item-name">Gigan Dame</td>
+            <td class="price-col">100,000</td>
+            <td class="price-col">150,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Evil Cuddle Bear</td>
+            <td class="qty-col">100</td>
+            <td class="price-col">30,000</td>
+            <td class="item-name">Theri Dame + HP</td>
+            <td class="price-col">100,000</td>
+            <td class="price-col">150,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">x15</td>
+            <td class="qty-col">100</td>
+            <td class="price-col">20,000</td>
+            <td class="item-name">Megatherium Dame + HP</td>
+            <td class="price-col">80,000</td>
+            <td class="price-col">120,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Candy</td>
+            <td class="qty-col">1,000</td>
+            <td class="price-col">20,000</td>
+            <td class="item-name">Spino Dame + HP</td>
+            <td class="price-col">80,000</td>
+            <td class="price-col">120,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Kích dục xanh / đỏ</td>
+            <td class="qty-col">100</td>
+            <td class="price-col">20,000</td>
+            <td class="item-name">Rex Dame + HP</td>
+            <td class="price-col">80,000</td>
+            <td class="price-col">120,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">YoYo</td>
+            <td class="qty-col">100</td>
+            <td class="price-col">40,000</td>
+            <td class="item-name">Mosa Dame + HP</td>
+            <td class="price-col">80,000</td>
+            <td class="price-col">120,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Turret 7 màu</td>
+            <td class="qty-col">10</td>
+            <td class="price-col">20,000</td>
+            <td class="item-name">Tuso Dame + HP</td>
+            <td class="price-col">80,000</td>
+            <td class="price-col">120,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Tek Gen / Rep / Tele</td>
+            <td class="qty-col">1</td>
+            <td class="price-col">10,000</td>
+            <td class="item-name">Bronto HP</td>
+            <td class="price-col">100,000</td>
+            <td class="price-col">150,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Tek Kibble / Giáp / Súng</td>
+            <td class="qty-col">1</td>
+            <td class="price-col">50,000</td>
+            <td class="item-name">Qz HP</td>
+            <td class="price-col">80,000</td>
+            <td class="price-col">120,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Khiên Tek</td>
+            <td class="qty-col">1</td>
+            <td class="price-col">20,000</td>
+            <td class="item-name">Argen Wei / Qz Wei</td>
+            <td class="price-col">30,000</td>
+            <td class="price-col">50,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Bộ Fam 5 món</td>
+            <td class="qty-col">1</td>
+            <td class="price-col">10,000</td>
+            <td class="item-name">Uni / Noctis</td>
+            <td class="price-col">40,000</td>
+            <td class="price-col">70,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Element</td>
+            <td class="qty-col">1,000</td>
+            <td class="price-col">10,000</td>
+            <td class="item-name">Thú OP PVP</td>
+            <td class="price-col">100,000</td>
+            <td class="price-col"></td>
+        </tr>
+        <tr>
+            <td colspan="3" rowspan="4" style="background-color: #eee; text-align: center;">... các vật phẩm khác ...</td>
+            <td class="item-name">Lớn nhanh</td>
+            <td colspan="2" class="price-col">10,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Sơn thú</td>
+            <td colspan="2" class="price-col">5,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">100% imprinting</td>
+            <td colspan="2" class="price-col">20,000</td>
+        </tr>
+        <tr>
+            <td class="item-name">Trứng mù admin</td>
+            <td colspan="2" class="price-col">50,000</td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
